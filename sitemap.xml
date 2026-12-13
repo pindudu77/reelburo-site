@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://reelburo.com/</loc><lastmod>2026-12-13T19:58:16+00:00</lastmod>
+  <url><loc>https://reelburo.com/</loc><lastmod>2026-12-13T23:18:36+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://reelburo.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reelburo.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reelburo.com/"/>
   </url>
-  <url><loc>https://reelburo.com/en/</loc><lastmod>2026-12-13T09:30:12+00:00</lastmod>
+  <url><loc>https://reelburo.com/en/</loc><lastmod>2026-12-13T23:18:36+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://reelburo.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reelburo.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reelburo.com/"/>
@@ -21,4 +21,6 @@
   <url><loc>https://reelburo.com/shorts-pod-klyuch/</loc><lastmod>2026-12-13T19:18:49+00:00</lastmod></url>
   <url><loc>https://reelburo.com/videokontent-pod-klyuch/</loc><lastmod>2026-12-13T19:18:49+00:00</lastmod></url>
   <url><loc>https://reelburo.com/cases/</loc><lastmod>2026-12-13T09:30:12+00:00</lastmod></url>
+  <url><loc>https://reelburo.com/kalkulyator/</loc><lastmod>2026-12-13T23:18:36+00:00</lastmod></url>
+  <url><loc>https://reelburo.com/en/calculator/</loc><lastmod>2026-12-13T23:18:36+00:00</lastmod></url>
 </urlset>
