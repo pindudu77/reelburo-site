@@ -333,5 +333,13 @@
   }
 
   app.removeAttribute("hidden");
-  renderStep(0);
+  // 14.12.2026: с главной (блок под пакетами) приходят с уже выбранным ответом на первый вопрос:
+  // /kalkulyator/#type=avatar → ответ записан, человек продолжает со второго вопроса. Чужое в адресе — старт с первого.
+  var pre = /^#([a-z_]+)=([a-z0-9_]+)$/.exec(window.location.hash || "");
+  if (pre && steps[0].id === pre[1] && !steps[0].multi && findOpt(steps[0], pre[2]) && total > 1) {
+    answers[pre[1]] = pre[2];
+    renderStep(1);
+  } else {
+    renderStep(0);
+  }
 }());
