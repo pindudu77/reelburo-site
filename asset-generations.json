@@ -1,6 +1,6 @@
 [
  [
-  "app.d30ff761.js",
+  "app.d8f03958.js",
   "media/case-tg10-p1-b4b83b64.webp",
   "media/case-tg10-p2-eb10f98c.webp",
   "media/case-tg10-p3-c2b310aa.webp",
@@ -47,6 +47,11 @@
   "media/reel3-5a4e0a42.mp4",
   "media/reel3-poster-c6018469.webp",
   "oferta.72a1a6da.css",
+  "styles.bf8f7bd1.css",
+  "theme.f2cdc247.js"
+ ],
+ [
+  "app.d30ff761.js",
   "styles.935f019c.css",
   "theme.e52071c2.js"
  ],
@@ -54,8 +59,5 @@
   "app.b62f6a52.js",
   "styles.659a93c2.css",
   "theme.832f25ac.js"
- ],
- [
-  "oferta.cfd6859c.css"
  ]
 ]
