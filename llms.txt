@@ -1,6 +1,6 @@
 # Reelburo (Рилбюро, Рилбуро)
 
-> Reelburo (Рилбюро) · студия вертикального видео. Рилсы и шортсы под ключ: монтаж и ИИ-аватары. Снимать не нужно: в кадре говорит ведущий, которого подберём под вашу тему, а слова берём из ваших материалов. Хотите в кадре себя, сделаем вашего двойника по одному видео с телефона. Есть своя съёмка, смонтируем её. Готовый файл приходит в Telegram за 48 часов после согласования.
+> Reelburo (Рилбюро) · студия вертикального видео. Рилсы и шортсы под ключ: монтаж и ИИ-аватары. Снимать не нужно: в кадре ИИ-ведущий под вашу тему или ваш двойник по одному видео с телефона. Есть своя съёмка, смонтируем её.
 
 > Studio of done-for-you vertical videos (Reels, Shorts, TikTok): we edit the client's own footage, or produce
 > videos with licensed AI avatars when there is nothing to film. Russian and English content.
@@ -8,7 +8,7 @@
 Полная справка одной страницей (услуги, пакеты, условия, цены студий с датой сверки, вопросы и ответы): [llms-full.txt](https://reelburo.com/llms-full.txt)
 
 ## Коротко (RU)
-- Что делаем: Снимать не нужно: в кадре говорит ведущий, которого подберём под вашу тему, а слова берём из ваших материалов. Хотите в кадре себя, сделаем вашего двойника по одному видео с телефона. Есть своя съёмка, смонтируем её. Готовый файл приходит в Telegram за 48 часов после согласования.
+- Что делаем: Снимать не нужно: в кадре ИИ-ведущий под вашу тему или ваш двойник по одному видео с телефона. Есть своя съёмка, смонтируем её.
 - Кому подходит: Экспертам и услугам, которым нужен регулярный поток роликов; Онлайн-школам и продуктам: советы, разборы, ответы на вопросы клиентов; Тем, у кого съёмка уже есть: смонтируем и упакуем ваш материал
 - Кому не подходит: Нужна съёмочная команда на месте: репортажи, влоги, товар в руках; Мы не выезжаем на съёмки: снимаете вы, или ролик делает аватар; Если без камеры задача не решается, так и скажем
 - Цены: Старт: 6 000 ₽ (3 ролика · неделя · 2 000 ₽ за ролик); База: 24 000 ₽ (12 роликов в месяц · 2 000 ₽ за ролик); Поток: 32 000 ₽ (16 роликов в месяц · 2 000 ₽ за ролик); Студия: 60 000 ₽ (30 роликов в месяц · 2 000 ₽ за ролик); Автоматизация вашей рутины: от 15 000 ₽ (в месяц · к любому пакету)
@@ -17,7 +17,7 @@
 - Как заказать: написать в Telegram https://t.me/Xellent0 или WhatsApp +7 988 258-49-23, почта hi@reelburo.com
 
 ## Summary (EN)
-- What: Done-for-you Reels and Shorts: editing and AI avatars. No filming needed: a presenter speaks on camera, we pick one to match your topic, and the words come from your own materials. Want it to be you? We build your digital twin from a single phone recording. Got footage? We edit it. The finished file lands on Telegram 48 hours after approval.
+- What: Done-for-you Reels and Shorts: editing and AI avatars. No filming needed: an AI presenter matched to your topic, or your digital twin from a single phone recording. Got footage? We edit it.
 - Prices: Starter: $99 (3 videos · one week · $33 per video); Growth: $495 (16 videos a month · ~$31 per video); Studio: $895 (30 videos a month · ~$30 per video)
 - Timing: The first video ships within 48 hours of script approval or it is free.
 - How to order: Telegram https://t.me/Xellent0, WhatsApp +7 988 258-49-23, email hi@reelburo.com
