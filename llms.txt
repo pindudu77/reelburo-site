@@ -18,9 +18,10 @@
 
 ## Summary (EN)
 - What: Done-for-you Reels and Shorts: editing and AI avatars. No filming needed: an AI presenter matched to your topic, or your digital twin from a single phone recording. Got footage? We edit it.
-- Prices: Starter: $99 (3 videos · one week · $33 per video); Growth: $495 (16 videos a month · ~$31 per video); Studio: $895 (30 videos a month · ~$30 per video)
+- Prices: Starter: $75 (3 videos · one week · $25 per video); Base: $300 (12 videos a month · $25 per video); Growth: $400 (16 videos a month · $25 per video); Studio: $750 (30 videos a month · $25 per video); Your routine, automated: from $180 (a month · with any plan)
 - Timing: The first video ships within 48 hours of script approval or it is free.
 - How to order: Telegram https://t.me/Xellent0, WhatsApp +7 988 258-49-23, email hi@reelburo.com
+- Full reference in English (plans, terms, competitor prices with the check date, FAQ): [en/llms-full.txt](https://reelburo.com/en/llms-full.txt)
 
 ## Страницы и pages
 - [Главная, цены и примеры](https://reelburo.com/)
@@ -36,7 +37,9 @@
 - [Вопросы о роликах под ключ](https://reelburo.com/voprosy/): Ответы на частые вопросы о роликах под ключ: сколько стоит ролик, когда придёт первый, сколько правок, как оплатить, можно ли ваше лицо и голос.
 - [Сколько стоят рилсы под ключ: цены студий в 2026 году](https://reelburo.com/skolko-stoyat-rilsy-pod-klyuch/): Цены студий и сервисов на рилсы и шортсы по их сайтам: съёмка под ключ, только монтаж, ИИ-аватар. Что входит, сроки и дата сверки.
 - [Questions about done-for-you short videos](https://reelburo.com/en/faq/): Answers to common questions about done-for-you short videos: price per video, when the first one arrives, revisions, payment, using your own face and voice.
+- [How much short-form video costs: prices compared in 2026](https://reelburo.com/en/short-form-video-pricing/): Prices for Reels, TikTok and Shorts from the companies' own sites: editing subscriptions, agencies that also publish, AI avatar tools. What's included, turnaround and the date we checked.
 - [Кейсы](https://reelburo.com/cases/): Кейсы клиентов: задача, что сделали и результат в цифрах. Скриншоты статистики и ролики прямо на странице.
+- [Cases (EN)](https://reelburo.com/en/cases/): Client cases: the task, what we did and the result in numbers. Analytics screenshots and videos right on the page.
 - [Сколько стоят ваши ролики](https://reelburo.com/kalkulyator/): Посчитайте стоимость роликов за минуту: 7 вопросов, цена в месяц и цена теста. Точную цену назовём на созвоне.
 - [What your videos will cost](https://reelburo.com/en/calculator/): Estimate the cost of your short videos in a minute: 7 questions, a monthly price and a test price. We confirm the exact price on a call.
 - [Публичная оферта](https://reelburo.com/oferta/): условия работы, сроки, правки, оплата, права на ролики
@@ -47,4 +50,11 @@
 - [Автоматизированный контент-завод «под ключ»](https://reelburo.com/cases/#content-zavod)
 - [Вертикальные ролики: Reels и Shorts](https://reelburo.com/cases/#reels): 60.000+ просмотров в IT тематике
 - [Горизонтальные видео для YouTube](https://reelburo.com/cases/#youtube)
+
+## Cases (EN)
+- [Mihaylov Digital](https://reelburo.com/en/cases/#mihaylov-reels): 3,000,000 views in 14 days on Instagram Reels
+- [Mazza Corner](https://reelburo.com/en/cases/#mazza-corner): 500,000+ views and 200+ leads on YouTube and Instagram
+- [A done-for-you automated content factory](https://reelburo.com/en/cases/#content-zavod)
+- [Vertical videos: Reels and Shorts](https://reelburo.com/en/cases/#reels): 60,000+ views in the IT niche
+- [Horizontal videos for YouTube](https://reelburo.com/en/cases/#youtube)
 

@@ -5,7 +5,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://reelburo.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reelburo.com/"/>
   </url>
-  <url><loc>https://reelburo.com/en/</loc><lastmod>2026-12-14T20:16:38+00:00</lastmod>
+  <url><loc>https://reelburo.com/en/</loc><lastmod>2026-12-14T21:01:51+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://reelburo.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://reelburo.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reelburo.com/"/>
@@ -22,8 +22,18 @@
   <url><loc>https://reelburo.com/videokontent-pod-klyuch/</loc><lastmod>2026-12-14T20:12:57+00:00</lastmod></url>
   <url><loc>https://reelburo.com/voprosy/</loc><lastmod>2026-12-14T20:12:57+00:00</lastmod></url>
   <url><loc>https://reelburo.com/skolko-stoyat-rilsy-pod-klyuch/</loc><lastmod>2026-12-14T20:13:26+00:00</lastmod></url>
-  <url><loc>https://reelburo.com/en/faq/</loc><lastmod>2026-12-14T20:12:57+00:00</lastmod></url>
-  <url><loc>https://reelburo.com/cases/</loc><lastmod>2026-12-13T09:30:12+00:00</lastmod></url>
+  <url><loc>https://reelburo.com/en/faq/</loc><lastmod>2026-12-14T21:01:51+00:00</lastmod></url>
+  <url><loc>https://reelburo.com/en/short-form-video-pricing/</loc><lastmod>2026-12-14T21:01:51+00:00</lastmod></url>
+  <url><loc>https://reelburo.com/cases/</loc><lastmod>2026-12-14T21:01:51+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://reelburo.com/cases/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reelburo.com/en/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reelburo.com/en/cases/"/>
+  </url>
+  <url><loc>https://reelburo.com/en/cases/</loc><lastmod>2026-12-14T21:01:51+00:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://reelburo.com/cases/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reelburo.com/en/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reelburo.com/en/cases/"/>
+  </url>
   <url><loc>https://reelburo.com/kalkulyator/</loc><lastmod>2026-12-14T20:12:57+00:00</lastmod></url>
-  <url><loc>https://reelburo.com/en/calculator/</loc><lastmod>2026-12-13T23:18:36+00:00</lastmod></url>
+  <url><loc>https://reelburo.com/en/calculator/</loc><lastmod>2026-12-14T21:01:51+00:00</lastmod></url>
 </urlset>
