@@ -1,13 +1,30 @@
-# Reelburo
+# Reelburo (Рилбюро, Рилбуро)
 
-> Studio making done-for-you vertical videos (Reels, Shorts, TikTok): we edit
-> the client's own footage, or produce videos with licensed AI avatars when
-> there is nothing to film. The client sends a topic or raw footage; the team
-> scripts, voices, edits and delivers the finished 9:16 file on Telegram
-> within 48 hours of script approval. Russian and English content.
+> Reelburo (Рилбюро) · студия вертикального видео. Рилсы и шортсы под ключ: монтаж и ИИ-аватары. Снимать не нужно: в кадре говорит ведущий, которого подберём под вашу тему, а слова берём из ваших материалов. Хотите в кадре себя, сделаем вашего двойника по одному видео с телефона. Есть своя съёмка, смонтируем её. Готовый файл приходит в Telegram за 48 часов после согласования.
 
-- [Russian](https://reelburo.com/)
-- [English](https://reelburo.com/en/)
+> Studio of done-for-you vertical videos (Reels, Shorts, TikTok): we edit the client's own footage, or produce
+> videos with licensed AI avatars when there is nothing to film. Russian and English content.
+
+Полная справка одной страницей (услуги, пакеты, условия, цены студий с датой сверки, вопросы и ответы): [llms-full.txt](https://reelburo.com/llms-full.txt)
+
+## Коротко (RU)
+- Что делаем: Снимать не нужно: в кадре говорит ведущий, которого подберём под вашу тему, а слова берём из ваших материалов. Хотите в кадре себя, сделаем вашего двойника по одному видео с телефона. Есть своя съёмка, смонтируем её. Готовый файл приходит в Telegram за 48 часов после согласования.
+- Кому подходит: Экспертам и услугам, которым нужен регулярный поток роликов; Онлайн-школам и продуктам: советы, разборы, ответы на вопросы клиентов; Тем, у кого съёмка уже есть: смонтируем и упакуем ваш материал
+- Кому не подходит: Нужна съёмочная команда на месте: репортажи, влоги, товар в руках; Мы не выезжаем на съёмки: снимаете вы, или ролик делает аватар; Если без камеры задача не решается, так и скажем
+- Цены: Старт: 6 000 ₽ (3 ролика · неделя · 2 000 ₽ за ролик); База: 24 000 ₽ (12 роликов в месяц · 2 000 ₽ за ролик); Поток: 32 000 ₽ (16 роликов в месяц · 2 000 ₽ за ролик); Студия: 60 000 ₽ (30 роликов в месяц · 2 000 ₽ за ролик); Автоматизация вашей рутины: от 15 000 ₽ (в месяц · к любому пакету)
+- Сроки: Первый ролик выходит за 48 часов после согласования сценария, иначе он бесплатный.
+- Как идёт работа: 1. Бриф на 30 минут; 2. Сценарии; 3. Производство; 4. Готово в Telegram
+- Как заказать: написать в Telegram https://t.me/Xellent0 или WhatsApp +7 988 258-49-23, почта hi@reelburo.com
+
+## Summary (EN)
+- What: Done-for-you Reels and Shorts: editing and AI avatars. No filming needed: a presenter speaks on camera, we pick one to match your topic, and the words come from your own materials. Want it to be you? We build your digital twin from a single phone recording. Got footage? We edit it. The finished file lands on Telegram 48 hours after approval.
+- Prices: Starter: $99 (3 videos · one week · $33 per video); Growth: $495 (16 videos a month · ~$31 per video); Studio: $895 (30 videos a month · ~$30 per video)
+- Timing: The first video ships within 48 hours of script approval or it is free.
+- How to order: Telegram https://t.me/Xellent0, WhatsApp +7 988 258-49-23, email hi@reelburo.com
+
+## Страницы и pages
+- [Главная, цены и примеры](https://reelburo.com/)
+- [English version](https://reelburo.com/en/)
 - [Рилс без съёмки](https://reelburo.com/reels-bez-semki/): Ролики для Reels, Shorts и TikTok без камеры и без вашего лица в кадре. Темы берём из ваших постов, говорит ИИ-аватар. Цены, сроки и что нужно от вас.
 - [Рилсы под ключ](https://reelburo.com/rils-pod-klyuch/): Рилсы под ключ для бизнеса и экспертов: сценарий, монтаж, субтитры, ваша съёмка или ИИ-аватар. 3 ролика за 6 000 ₽, первый за 48 часов после согласования сценария.
 - [Сколько стоит смонтировать рилс](https://reelburo.com/skolko-stoit-montazh-reels/): Реальные цены на монтаж вертикальных роликов: фрилансер, сервис-автомат, студия, команда под ключ. За что платят в каждом случае и что входит в цену.
@@ -16,13 +33,13 @@
 - [Сервис-автомат или команда](https://reelburo.com/servis-ili-komanda/): Чем сервис автомонтажа отличается от команды под ключ: что на входе, что на выходе, сколько времени уходит у вас и когда дешёвый вариант выходит дороже.
 - [Шортсы под ключ](https://reelburo.com/shorts-pod-klyuch/): Шортсы под ключ: YouTube Shorts для бизнеса со сценарием, монтажом, субтитрами и обложкой. Ваша съёмка или ИИ-аватар, тот же ролик подходит для Reels и TikTok. 3 ролика за 6 000 ₽.
 - [Видео под ключ для бизнеса](https://reelburo.com/videokontent-pod-klyuch/): Видео и видеоконтент под ключ: сценарии, монтаж и короткие ролики партиями для Reels, Shorts и TikTok. Ваша съёмка или ИИ-аватар, от 2 000 ₽ за ролик, первый за 48 часов.
+- [Вопросы о роликах под ключ](https://reelburo.com/voprosy/): Ответы на частые вопросы о роликах под ключ: сколько стоит ролик, когда придёт первый, сколько правок, как оплатить, можно ли ваше лицо и голос.
+- [Сколько стоят рилсы под ключ: цены студий в 2026 году](https://reelburo.com/skolko-stoyat-rilsy-pod-klyuch/): Цены студий и сервисов на рилсы и шортсы по их сайтам: съёмка под ключ, только монтаж, ИИ-аватар. Что входит, сроки и дата сверки.
+- [Questions about done-for-you short videos](https://reelburo.com/en/faq/): Answers to common questions about done-for-you short videos: price per video, when the first one arrives, revisions, payment, using your own face and voice.
 - [Кейсы](https://reelburo.com/cases/): Кейсы клиентов: задача, что сделали и результат в цифрах. Скриншоты статистики и ролики прямо на странице.
 - [Сколько стоят ваши ролики](https://reelburo.com/kalkulyator/): Посчитайте стоимость роликов за минуту: 7 вопросов, цена в месяц и цена теста. Точную цену назовём на созвоне.
 - [What your videos will cost](https://reelburo.com/en/calculator/): Estimate the cost of your short videos in a minute: 7 questions, a monthly price and a test price. We confirm the exact price on a call.
 - [Публичная оферта](https://reelburo.com/oferta/): условия работы, сроки, правки, оплата, права на ролики
-- Contact: https://t.me/Xellent0 · WhatsApp +7 988 258-49-23 · hi@reelburo.com
-- Pricing (EN): Starter: $99 (3 videos · one week · $33 per video); Growth: $495 (16 videos a month · ~$31 per video); Studio: $895 (30 videos a month · ~$30 per video)
-- Pricing (RU): Старт: 6 000 ₽ (3 ролика · неделя · 2 000 ₽ за ролик); База: 24 000 ₽ (12 роликов в месяц · 2 000 ₽ за ролик); Поток: 32 000 ₽ (16 роликов в месяц · 2 000 ₽ за ролик); Студия: 60 000 ₽ (30 роликов в месяц · 2 000 ₽ за ролик); Автоматизация вашей рутины: от 15 000 ₽ (в месяц · к любому пакету)
 
 ## Cases (RU)
 - [Mihaylov Digital](https://reelburo.com/cases/#mihaylov-reels): 3 000 000 просмотров за 14 дней в Instagram Reels
@@ -31,122 +48,3 @@
 - [Вертикальные ролики: Reels и Shorts](https://reelburo.com/cases/#reels): 60.000+ просмотров в IT тематике
 - [Горизонтальные видео для YouTube](https://reelburo.com/cases/#youtube)
 
-## How it works
-1. A 30-minute brief: One call: product, audience, tone and format. Every video after that runs off the same brief.
-2. Scripts: We write the texts for your topics and send them for approval. Changes happen before production, not after.
-3. Production: We edit your footage or hand the script to an AI avatar: pacing, design, your style.
-4. Delivered on Telegram: Files arrive in the chat. Download and post: Reels, Shorts, TikTok. No access to your accounts needed.
-
-## Guarantees
-The first package, starter or full, is paid 50/50: half upfront, half on delivery.
-Not a fit? You simply do not continue, no obligations.
-Every plan includes scripts, editing and design, from your footage or with an AI avatar.
-One revision per video, two on Studio.
-Final files come without watermarks, and your own footage stays yours.
-The first video ships within 48 hours of script approval or it is free.
-The exact price depends on the video format and is fixed at the brief.
-After that videos ship in scheduled batches.
-
-## Good fit / bad fit
-Good: Experts and services that need a steady stream of videos; Online schools and products: tips, breakdowns, answers to customer questions; Anyone who already films: we'll edit and package your footage
-Bad: You need a crew on location: reportage, vlogs, product-in-hand shots; We do not come out to film: either you shoot, or the avatar makes the video; If the task can't be solved without a camera crew, we'll say so
-
-## FAQ (EN)
-**Why is this better than a regular shoot?** Speed, consistency and almost none of your time and effort.
-No camera, no lighting, no retakes.
-A video ships 48 hours after script approval, and the face and voice stay the same across the feed.
-**How are you different from content farms?** Content farms run a template pipeline with a one-to-two-week setup.
-We write scripts for your product, approve them before editing and include a revision per video.
-No onboarding: a 30-minute brief, and the video ships 48 hours after the script.
-**Doesn't it look cheap?** We approve the avatar look and delivery with you before production.
-Your own avatar built from your face and voice, or a ready one from the catalog.
-Everything is made to your liking.
-**How long until the first video?** 48 hours after script approval, and the script arrives the day of the brief.
-After that we work on a schedule, usually a batch of videos every week.
-**Any hidden fees?** No.
-The package price is fixed at the brief and depends on the video format.
-Inside: AI-tool subscriptions, avatar licensing, voice-over, design and a revision per video.
-You only pay extra if you ask for more, like additional revisions.
-**I already have footage. Will you do editing only?** Yes.
-Send us your phone footage and you get back a fully edited and designed video, same 48-hour turnaround.
-Package prices stay the same: we charge per video, not per format.
-**I have no footage and I do not want to film. What then?** Then you do not have to film at all.
-Material is almost always there: a channel, a site, a price list, the questions clients ask you every week. We turn that into scripts.
-On camera there is a real person nobody filmed, an AI presenter picked to match your niche and approved by you before production.
-The main format is your own twin: your face and your voice, from a single phone recording.
-**Do you post the videos for us?** Usually we deliver finished files and you post them in a minute: no account access, no passwords.
-There is also a posting option: we publish through a scheduling service, still no passwords needed.
-Discussed at the brief.
-**How does payment work?** The first package: 50% upfront, 50% on delivery.
-After that packages are paid upfront, by card or transfer, details on Telegram.
-No auto-charges: you confirm each month yourself.
-**What if the format doesn't land?** That is what Starter is for: 3 videos in a week, paid 50/50.
-Not a fit? You simply do not continue, no obligations.
-We will still revise the first video either way.
-**How many revisions are included?** One revision per video, two on Studio.
-More by agreement.
-Usually it is not needed: scripts are approved before editing.
-**Which languages?** Almost any: the avatar speaks more than 175 languages.
-Most of our work is Russian and English.
-One script can ship in several languages at once, no accent.
-**Is this legal?** Yes. We use licensed avatars: the people behind them gave the service consent for commercial use. Platforms allow this content. Where an "AI-made" label is required, we add it. It is a platform rule, not a ban.
-**Can it be my face and voice?** Yes, that is the main format: the avatar is built from your face and voice.
-You record yourself in the service following our guide and confirm consent on camera right there.
-Likeness is tuned with your photos and a voice note; treat the first video as a fitting, a couple of revisions is normal.
-Do not want to film at all? We will pick a ready avatar from the catalog.
-**Won't the algorithms bury AI videos?** Platforms downrank boring, not "AI": weak hooks and flat delivery.
-That is why we approve every script before editing and obsess over the first three seconds.
-We guarantee steady production and quality.
-On Studio, we review your numbers monthly and change what is not working.
-**Who owns the videos?** You do. Post them anywhere, as much as you want, with no restrictions and no licensing fees.
-
-## FAQ (RU)
-**Чем это лучше обычной съёмки?** Скорость, стабильность и почти ноль вашего времени и сил.
-Не нужны камера, свет и дубли.
-Ролик выходит через 48 часов после согласования сценария, а лицо и голос одинаковые во всей ленте.
-**Чем вы отличаетесь от контент-заводов?** Контент-заводы гонят шаблонный конвейер с запуском в одну-две недели.
-У нас сценарии под ваш продукт с согласованием до монтажа и правка на каждый ролик.
-Старт без внедрения: бриф 30 минут, ролик через 48 часов после сценария.
-**А это не выглядит дёшево?** Внешность и подачу аватара согласуем с вами до производства.
-Свой аватар из вашего лица и голоса, или готовый из каталога.
-Всё делается под ваши пожелания.
-**Сколько ждать первый ролик?** 48 часов после согласования сценария, а сценарий присылаем в день брифа.
-Дальше работаем по графику, обычно партия роликов раз в неделю.
-**Есть скрытые доплаты?** Нет.
-Цена пакета фиксируется на брифе и зависит от формата ролика.
-Внутри: подписки на ИИ-сервисы, лицензия аватара, озвучка, оформление и правка на ролик.
-Доплата возможна только по вашей инициативе, например за дополнительные правки.
-**У меня есть свои видео. Возьмёте только монтаж?** Да.
-Присылаете съёмку с телефона, возвращаем готовый ролик с монтажом и оформлением в те же 48 часов.
-Цены пакетов те же: считаем за ролик, а не за формат.
-**Своей съёмки нет и сниматься не хочу. Что тогда?** Тогда снимать ничего и не надо.
-Материалы найдутся почти всегда: канал, сайт, прайс, частые вопросы клиентов, ваши голосовые с ответами. Из них пишем сценарии.
-В кадре будет живой человек, которого не снимали: ИИ-ведущий. Подбираем его под вашу нишу и показываем на согласование до производства.
-Основной формат это ваш собственный двойник: ваше лицо и ваш голос, по одному видео с телефона.
-Третий ролик в примерах на этой странице сделан именно так.
-**Вы публикуете ролики за нас?** Обычно отдаём готовые файлы, вы публикуете сами за минуту: доступ к аккаунтам и пароли не нужны.
-Есть формат с выкладкой: публикуем через сервис-посредник, пароли всё равно не нужны.
-Обсуждается на брифе.
-**Как проходит оплата?** Первый пакет: 50% в начале работы, 50% после сдачи.
-Дальше пакеты оплачиваются вперёд, картой или переводом, реквизиты пришлём в Telegram.
-Никаких автосписаний: следующий месяц вы подтверждаете сами.
-После оплаты приходит чек из «Мой налог»: этого достаточно, чтобы провести расход по бухгалтерии.
-**Что если формат не зайдёт?** Для этого и есть «Старт»: 3 ролика за неделю с оплатой 50/50.
-Не зашло: вы просто не продолжаете, никаких обязательств по пакету.
-Правку на первый ролик сделаем в любом случае.
-**Сколько правок входит?** Одна правка на каждый ролик, в «Студии» две.
-Больше по договорённости.
-Обычно не нужно: сценарий согласуем до монтажа.
-**На каких языках?** Практически на любом: аватар говорит более чем на 175 языках.
-Чаще всего делаем русский и английский.
-Один сценарий можно выпустить сразу на нескольких языках без акцента.
-**А это легально?** Да. Мы используем лицензированные аватары: люди на них дали сервису согласие на коммерческое использование. Площадки такой контент разрешают. Там, где нужна пометка «создано с ИИ», мы её ставим, это требование площадки, а не запрет.
-**Можно моё лицо и голос?** Да, это основной формат: аватар делается из вашего лица и голоса.
-Вы записываете себя в сервисе по нашей инструкции и там же на камеру подтверждаете согласие.
-Похожесть добиваем вашими фото и голосовым, первый ролик считаем примеркой: пара кругов правок это норма.
-Не хотите сниматься вообще: возьмём готового аватара из каталога.
-**Алгоритмы не режут охваты ИИ-роликам?** Площадки понижают не «ИИ», а скучное: слабый хук и монотонную подачу.
-Поэтому сценарий согласуем до монтажа и отдельно работаем над первыми тремя секундами.
-Гарантируем постоянный продакшн и качество.
-В «Студии» раз в месяц разбираем цифры и меняем то, что не сработало.
-**Кому принадлежат ролики?** Вам. Публикуйте где угодно и сколько угодно, без ограничений и лицензионных доплат.
