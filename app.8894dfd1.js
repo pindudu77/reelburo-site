@@ -8,7 +8,7 @@
 
 (function () {
   "use strict";
-
+  
   // --- ролики: заиграл один — остальные молчат ---
   var reels = document.querySelectorAll("video.reel");
   reels.forEach(function (video) {
@@ -86,14 +86,9 @@
     }
   });
 
-  // --- превью первого экрана (17.10): беззвучный фон; кому движение мешает
-  // (prefers-reduced-motion) — стоп-кадр: снимаем autoplay и ставим на паузу.
-  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    document.querySelectorAll("video.reel-prev").forEach(function (v) {
-      v.removeAttribute("autoplay");
-      v.pause();
-    });
-  }
+  // --- превью первого экрана: беззвучный фон (autoplay muted loop в разметке) играет у всех, и при системном
+  // «Уменьшении движения»: владелец 15.12 «почему у них нет анимации на главном экране» — у него эта настройка
+  // включена, и кадры стояли. Раньше здесь ролики ставились на паузу; запуск по нажатию живёт в одной кнопке ниже.
 
   // --- переключатель темы: ставит data-theme и запоминает выбор ---
   var themeBtn = document.querySelector(".theme-btn");
@@ -109,8 +104,8 @@
       themeBtn.setAttribute("aria-pressed", next === "dark" ? "true" : "false");
       // Панель браузера — вслед за темой (значения = --bg из styles.css)
       var meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute("content", next === "dark" ? "#16191F" : "#F2F3F5");
-      try { localStorage.setItem("reelburo:theme", next); }
+      if (meta) meta.setAttribute("content", next === "dark" ? "#0F2629" : "#F4EDE0");
+      try { localStorage.setItem("reelburo:theme2", next); }
       catch (e) { /* приватный режим — тема живёт до перезагрузки */ }
     });
   }
