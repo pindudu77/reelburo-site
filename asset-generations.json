@@ -1,6 +1,6 @@
 [
  [
-  "app.8894dfd1.js",
+  "app.8e17aee3.js",
   "media/case-kireev-p1-5a888157.webp",
   "media/case-kireev-p2-a2805372.webp",
   "media/case-kireev-p3-5dcc8143.webp",
@@ -50,19 +50,16 @@
   "media/reel3-5a4e0a42.mp4",
   "media/reel3-poster-874d596c.webp",
   "oferta.2d0ab7ac.css",
+  "styles.8d53e9f6.css",
+  "theme.d3e39375.js"
+ ],
+ [
+  "app.8894dfd1.js",
   "styles.5462c868.css",
   "theme.f2cdc247.js"
  ],
  [
   "app.bc3eb859.js",
   "styles.b9c450a1.css"
- ],
- [
-  "app.d8f03958.js",
-  "media/reel1-poster-4ba45352.webp",
-  "media/reel2-poster-de5bef1f.webp",
-  "media/reel3-poster-c6018469.webp",
-  "oferta.72a1a6da.css",
-  "styles.bf8f7bd1.css"
  ]
 ]
