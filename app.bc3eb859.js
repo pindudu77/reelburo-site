@@ -8,6 +8,8 @@
 
 (function () {
   "use strict";
+  // --- animation preview (15.12): ?motion=1 shows it even where the system asks for reduced motion ---
+  if (/[?&]motion=1(&|$)/.test(location.search)) document.documentElement.classList.add("force-motion");
 
   // --- ролики: заиграл один — остальные молчат ---
   var reels = document.querySelectorAll("video.reel");
@@ -109,8 +111,8 @@
       themeBtn.setAttribute("aria-pressed", next === "dark" ? "true" : "false");
       // Панель браузера — вслед за темой (значения = --bg из styles.css)
       var meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute("content", next === "dark" ? "#0F1115" : "#F2F3F5");
-      try { localStorage.setItem("reelburo:theme", next); }
+      if (meta) meta.setAttribute("content", next === "dark" ? "#0F2629" : "#F4EDE0");
+      try { localStorage.setItem("reelburo:theme2", next); }
       catch (e) { /* приватный режим — тема живёт до перезагрузки */ }
     });
   }

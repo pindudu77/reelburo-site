@@ -1,14 +1,20 @@
 # Reelburo: full reference for AI assistants
 
-> Short-form video studio. Done-for-you Reels and Shorts: editing and AI avatars. $25 per video on Starter. The first video ships within 48 hours of script approval or it is free.
+> Short-form video studio. Done-for-you Reels and Shorts: editing and AI avatars. $25 per video on Starter. The first video ships within 48 hours of script approval.
 
 Updated: December 15, 2026. Site: https://reelburo.com/en/ (Russian version with prices in rubles: https://reelburo.com/).
 Every number here comes from the pages of the site. Short map: https://reelburo.com/llms.txt
 
 ## What we do
-- No filming needed: an AI presenter matched to your topic, or your digital twin from a single phone recording. Got footage? We edit it.
+- Videos that bring followers and leads. No filming needed: an AI presenter or your digital twin. Got footage? We edit it.
 - Files arrive in the chat. Download and post: Reels, Shorts, TikTok. No access to your accounts needed.
 - Languages. Almost any: the avatar speaks more than 175 languages. Most of our work is Russian and English. One script can ship in several languages at once, no accent.
+
+## Client results in numbers
+Views depend on the topic: a narrow one gets hundreds of thousands, a broad one gets millions. So every case shows both the views and how many people came.
+- Moving to Italy: 207,916 views in 3 months, +1,112 followers. [Open the case and screenshots](https://reelburo.com/en/cases/#kireev-italy)
+- Crypto: 500,000 views, +200 leads. [Open the case and screenshots](https://reelburo.com/en/cases/#mazza-corner)
+- Digital agency: 3,000,000 views in 14 days, +1,000 followers. [Open the case and screenshots](https://reelburo.com/en/cases/#mihaylov-reels)
 
 ## A good fit
 - Experts and services that need a steady stream of videos
@@ -28,29 +34,29 @@ Every number here comes from the pages of the site. Short map: https://reelburo.
 
 ## Plans and prices (USD)
 - **Starter**: $75 (3 videos · one week · $25 per video). See how the format lands with your own audience.
-  - 3 videos in 7 days
-  - First one within 48 hours
+  - First video within 48 hours
   - Scripts and approval
   - Avatar look and voice approved with you
-  - Pay 50/50: half upfront, half on delivery
+  - Paid in two halves: upfront and on delivery
 - **Base**: $300 (12 videos a month · $25 per video). A steady rhythm: three videos a week, every week.
-  - 12 videos a month
   - Scripts and approval
   - One revision per video
+  - Videos ship in scheduled batches
 - **Growth**: $400 (16 videos a month · $25 per video). A steady feed: four videos a week, every week.
-  - 16 videos a month
   - Topic plan a month ahead
   - One revision per video
   - Same-day replies in chat
 - **Studio**: $750 (30 videos a month · $25 per video). Several platforms, or two languages at once.
-  - Up to 30 videos a month, $25 for each extra
-  - One script in several languages at once (each language is a separate video)
-  - Priority: your videos are edited first
+  - Up to 30 videos a month
+  - One script in several languages at once
+  - Your videos are edited first
+  - $25 for each extra video
+  - Each language is a separate video
   - Two revisions per video
   - Monthly numbers review: we look at every video and adjust the scripts
 
 ## Add-on
-- **Your routine, automated**: from $180 (a month · with any plan). Videos go out on schedule, and an auto-responder answers messages first.
+- **Your routine, automated**: from $145 (a month · with any plan). Videos go out to your social networks on schedule, and an auto-responder answers messages and comments right away. A new feature: while we fine-tune it, the price is reduced. The regular price is from $180 a month. We set everything up, you install nothing. Monthly payment, switch it off any day.
   - Automatic posting to the most popular social networks
   - Auto-replies in direct messages and comments
   - A reply in direct messages when someone comments a keyword
@@ -58,15 +64,13 @@ Every number here comes from the pages of the site. Short map: https://reelburo.
   - Ideas for new videos in the bot
 
 ## What is included and terms
-- The first package, starter or full, is paid 50/50: half upfront, half on delivery.
-- Not a fit? You simply do not continue, no obligations.
+- The first package is paid in two halves: half upfront, half on delivery.
+- Whether to continue is your call after it, no obligations.
+- The first video ships within 48 hours of script approval.
 - Every plan includes scripts, editing and design, from your footage or with an AI avatar.
 - One revision per video, two on Studio.
 - Final files come without watermarks, and your own footage stays yours.
-- The first video ships within 48 hours of script approval or it is free.
 - The exact price depends on the video format and is fixed at the brief.
-- After that videos ship in scheduled batches.
-- Automation is a separate add-on, from $180 a month: scheduled posting, auto-replies in direct messages and comments.
 - Payment. The first package: 50% upfront, 50% on delivery. After that packages are paid upfront, by card or transfer, details on Telegram. No auto-charges: you confirm each month yourself.
 
 ## Short-form video prices (checked against the companies' sites December 15, 2026)
@@ -139,7 +143,7 @@ After that we work on a schedule, usually a batch of videos every week.
 No.
 The package price is fixed at the brief and depends on the video format.
 Inside: AI-tool subscriptions, avatar licensing, voice-over, design and a revision per video.
-You only pay extra if you ask for more, like additional revisions.
+You only pay extra if you ask for more, like additional revisions or social media automation.
 
 ### I already have footage. Will you do editing only?
 Yes.
@@ -154,8 +158,8 @@ The main format is your own twin: your face and your voice, from a single phone 
 
 ### Do you post the videos for us?
 Usually we deliver finished files and you post them in a minute: no account access, no passwords.
-There is also a posting option: we publish through a scheduling service, still no passwords needed.
-Discussed at the brief.
+There is also automation: videos go out to your social networks on schedule, and an auto-responder answers messages and comments. Still no passwords needed.
+It is an add-on to any plan, the price is in the plans section.
 
 ### How does payment work?
 The first package: 50% upfront, 50% on delivery.
@@ -203,6 +207,7 @@ You do. Post them anywhere, as much as you want, with no restrictions and no lic
 - [Cases](https://reelburo.com/en/cases/): Client cases: the task, what we did and the result in numbers. Analytics screenshots and videos right on the page.
 
 ## Cases (EN)
+- [Kireev: moving to Italy](https://reelburo.com/en/cases/#kireev-italy): 207,916 views in three months on Instagram
 - [Mihaylov Digital](https://reelburo.com/en/cases/#mihaylov-reels): 3,000,000 views in 14 days on Instagram Reels
 - [Mazza Corner](https://reelburo.com/en/cases/#mazza-corner): 500,000+ views and 200+ leads on YouTube and Instagram
 - [A done-for-you automated content factory](https://reelburo.com/en/cases/#content-zavod)
